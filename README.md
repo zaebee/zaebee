@@ -29,11 +29,6 @@
 - **[CGIS — codegraph-brain](https://github.com/zaebee/codegraph-brain)** — Code Graph Intelligence System: turns source code into a deterministic semantic graph (AST-based FQN resolution, multi-layer ontology, drift gates in CI) and serves it to AI coding agents as MCP tools.
 - **[evaluator](https://github.com/zaebee/evaluator)** — offline evaluator for LLM coding-agent traces: exploit detection, multi-dimensional scoring, and a cross-model leaderboard.
 
-#### 📈 GitHub
-
-[![Andrey's GitHub stats](https://github-readme-stats.vercel.app/api?username=zaebee&show_icons=true&hide_border=true&count_private=true)](https://github.com/zaebee)
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=zaebee&layout=compact&hide_border=true&langs_count=8)](https://github.com/zaebee)
-
 ---
 
 <sub>🍰 When I'm not shipping backends, I bake cakes.</sub>
