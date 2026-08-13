@@ -4,7 +4,7 @@
 
 10+ years shipping production services and web apps. Currently owning the backend of a vehicle-rental SaaS and — on the side — building **infrastructure for AI agents**: LLM apps, RAG / vector search, and MCP servers for coding agents.
 
-🔭 Open to backend / AI-engineering roles &nbsp;·&nbsp; 🌐 [space.zae.life](https://space.zae.life) &nbsp;·&nbsp; ✈️ [@zaebuntu](https://t.me/zaebuntu)
+🔭 Open to backend / AI-engineering roles &nbsp;·&nbsp; 🌐 [zae.life](https://zae.life) &nbsp;·&nbsp; ✈️ [@zaebuntu](https://t.me/zaebuntu)
 
 ---
 
